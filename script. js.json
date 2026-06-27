@@ -1,0 +1,86 @@
+const correctAnswers = {
+        q1: "0",
+            q2: "1",
+                q3: "1",
+                    q4: "0",
+                        q5: "1"
+};
+
+document.getElementById("submitBtn").addEventListener("click", function () {
+
+        let score = 0;
+
+            // Remove old colors
+                document.querySelectorAll(".question label").forEach(label => {
+                            label.classList.remove("correct", "wrong");
+                });
+
+                    // Check Answers
+                        for (let key in correctAnswers) {
+
+                                    let options = document.getElementsByName(key);
+
+                                            options.forEach(option => {
+
+                                                            if (option.value === correctAnswers[key]) {
+                                                                                option.parentElement.classList.add("correct");
+                                                            }
+
+                                                                        if (option.checked) {
+
+                                                                                            if (option.value === correctAnswers[key]) {
+                                                                                                                    score++;
+                                                                                            } else {
+                                                                                                                    option.parentElement.classList.add("wrong");
+                                                                                            }
+
+                                                                        }
+
+                                                                                    option.disabled = true;
+
+                                            });
+
+                        }
+
+                            let message = "";
+
+                                if (score === 5) {
+                                            message = "🏆 Excellent!";
+                                }
+                                    else if (score >= 4) {
+                                                message = "😊 Very Good!";
+                                    }
+                                        else if (score >= 3) {
+                                                    message = "👍 Good Job!";
+                                        }
+                                            else if (score >= 2) {
+                                                        message = "🙂 Keep Practicing!";
+                                            }
+                                                else {
+                                                            message = "📚 Better Luck Next Time!";
+                                                }
+
+                                                    const result = document.getElementById("result");
+
+                                                        result.style.display = "block";
+
+                                                            result.innerHTML = `
+                                                                    <h2>Your Score : ${score} / 5</h2>
+                                                                            <h3>${message}</h3>
+                                                                                `;
+
+});
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                                                                                            }
+                                                                                            }
+                                                                        }
+                                                            }
+                                            })
+                        }
+                })
+})
+}

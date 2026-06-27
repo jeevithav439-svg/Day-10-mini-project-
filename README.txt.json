@@ -1,0 +1,112 @@
+README.txt
+
+===========================================
+Mini Project 2 – Online Quiz Application
+===========================================
+
+Project Title:
+Mini Project 2 – Online Quiz Application
+
+Technologies Used:
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+
+-------------------------------------------
+Project Description
+-------------------------------------------
+
+The Online Quiz Application is a responsive web application developed using HTML, CSS, and JavaScript. It allows users to answer multiple-choice questions, submit the quiz, calculate their score, and view the correct and incorrect answers.
+
+-------------------------------------------
+Features
+-------------------------------------------
+
+✔ Responsive and Attractive User Interface
+
+✔ Multiple Choice Questions
+
+✔ One Answer Selection Per Question
+
+✔ Automatic Score Calculation
+
+✔ Displays Final Score
+
+✔ Performance Message Based on Score
+
+✔ Correct Answers Highlighted in Green
+
+✔ Incorrect Selected Answers Highlighted in Red
+
+✔ Reset Button
+
+✔ Smooth Animations
+
+✔ Developed Using Pure HTML, CSS and JavaScript
+
+-------------------------------------------
+Project Files
+-------------------------------------------
+
+Online Quiz Application/
+
+├── index.html
+├── style.css
+├── script.js
+├── images/
+│     └── quiz-banner.png
+└── README.txt
+
+-------------------------------------------
+How to Run
+-------------------------------------------
+
+1. Download the project folder.
+
+2. Open the folder in Visual Studio Code.
+
+3. Open index.html in any web browser
+   (or use Live Server).
+
+   4. Answer all quiz questions.
+
+   5. Click the "Submit Quiz" button.
+
+   6. Your score and performance message
+      will be displayed.
+
+      -------------------------------------------
+      Performance Messages
+      -------------------------------------------
+
+      Score 5/5  → 🏆 Excellent!
+
+      Score 4/5  → 😊 Very Good!
+
+      Score 3/5  → 👍 Good Job!
+
+      Score 2/5  → 🙂 Keep Practicing!
+
+      Score 0–1/5 → 📚 Better Luck Next Time!
+
+      -------------------------------------------
+      Requirements
+      -------------------------------------------
+
+      • HTML5
+      • CSS3
+      • JavaScript (Vanilla JS)
+      • No Bootstrap
+      • No jQuery
+      • No React
+      • No Angular
+      • No Vue
+
+      -------------------------------------------
+      Author
+      -------------------------------------------
+
+      Mini Project 2
+      Online Quiz Application
+
+      Developed using HTML5, CSS3 and Vanilla JavaScript.
